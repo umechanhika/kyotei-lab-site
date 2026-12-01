@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Tue, 01 Dec 2026 23:42:41 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:56:11 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【12月2日】今日の競艇AI予想|データ厳選3レースを無料公開(鳴門・若松・住之江)</title>
+    <link>https://kyotei-lab.com/forecast-2026-12-02/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-02/</guid>
+    <pubDate>Wed, 02 Dec 2026 00:56:11 +0900</pubDate>
+    <description>12月2日の競艇(ボートレース)予想。鳴門・若松・住之江からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
+  </item>
   <item>
     <title>【12月1日】競艇AI予想の答え合わせ — 0/3的中</title>
     <link>https://kyotei-lab.com/result-2026-12-01/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/column-2026-11-23/</guid>
     <pubDate>Mon, 23 Nov 2026 03:12:06 +0900</pubDate>
     <description>【データで見る競艇】イン逃げが決まりやすい場ランキング(11月版)。ボートレース公式データを機械集計したコラムです。</description>
-  </item>
-  <item>
-    <title>【11月23日】今日の競艇AI予想|データ厳選3レースを無料公開(びわこ・大村)</title>
-    <link>https://kyotei-lab.com/forecast-2026-11-23/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-11-23/</guid>
-    <pubDate>Mon, 23 Nov 2026 00:55:17 +0900</pubDate>
-    <description>11月23日の競艇(ボートレース)予想。びわこ・大村からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
   </item>
 </channel>
 </rss>
