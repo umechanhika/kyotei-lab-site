@@ -24,6 +24,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://kyotei-lab.com/", "name": "\u30c8\u30c3\u30d7", "position": 1}, {"@type": "ListItem", "item": "https://kyotei-lab.com/how-it-works/", "name": "\u7af6\u8247AI\u4e88\u60f3\u3068\u306f|\u4ed5\u7d44\u307f\u30fb\u4f7f\u3046\u30c7\u30fc\u30bf\u30fb\u7684\u4e2d\u5b9f\u7e3e\u306e\u5168\u516c\u958b", "position": 2}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PXSQ5PEJ99"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PXSQ5PEJ99');</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zms3o4ms1t");</script>
 </head>
 <body>
 <header class="site-header">
@@ -61,7 +62,7 @@
 <h2>予想のロジック</h2>
 <p>各艇について上記の項目を重み付きで合算したスコアを計算し、スコア順に艇をランク付けします。買い目はスコア1位を1着に固定し、2〜4位の艇を2・3着に並べる3連単6点フォーメーションです。その日の全レースのうち、1位と2位のスコア差が大きい(=データ上の評価が割れなかった)レースだけを厳選して記事にします。</p>
 <p>いま使っている重みは次のとおりです。棒が長い項目ほどスコアへの影響が大きく、毎週の自動チューニングで入れ替わります。</p>
-<figure class="wp-block-image"><img src="/img/how-it-works-weights.png" alt="予想スコアの評価項目と重み(上位10項目)。最も大きいのは枠番の4.01" width="1000" height="868" loading="lazy" /></figure>
+<figure class="wp-block-image"><img src="/img/how-it-works-weights.png" alt="予想スコアの評価項目と重み(上位10項目)。最も大きいのは級別×枠番の2.62" width="1000" height="868" loading="lazy" /></figure>
 <h2>毎週の自動チューニング</h2>
 <p>スコアの重みは固定ではありません。毎週、直近180日のデータで新しい重み候補を探索し、直近30日の検証期間で現行の重みと成績を比較します。上回った場合のみ採用する(champion/challenger方式)ため、成績を悪化させる変更は自動的に棄却されます。</p>
 <h2>記事も自動生成です</h2>
