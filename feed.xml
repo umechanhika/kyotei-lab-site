@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 07 Dec 2026 03:12:23 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 06:23:21 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【12月7日】今日の競艇AI予想|データ厳選3レースを無料公開(宮島・常滑・蒲郡)</title>
+    <link>https://kyotei-lab.com/forecast-2026-12-07/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-07/</guid>
+    <pubDate>Mon, 07 Dec 2026 06:23:21 +0900</pubDate>
+    <description>12月7日の競艇(ボートレース)予想。宮島・常滑・蒲郡からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
+  </item>
   <item>
     <title>【データで見る競艇】コース別1着率の最新データ(12月版)</title>
     <link>https://kyotei-lab.com/column-2026-12-07/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-11-27/</guid>
     <pubDate>Fri, 27 Nov 2026 00:57:54 +0900</pubDate>
     <description>11月27日の競艇(ボートレース)予想。鳴門・宮島・大村からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
-  </item>
-  <item>
-    <title>【11月26日】競艇AI予想の答え合わせ — 1/3的中・払戻5,170円</title>
-    <link>https://kyotei-lab.com/result-2026-11-26/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/result-2026-11-26/</guid>
-    <pubDate>Thu, 26 Nov 2026 23:39:38 +0900</pubDate>
-    <description>11月26日の競艇予想の結果は3レース中1的中(回収率287.2%)。全買い目と払戻を包み隠さず公開しています。</description>
   </item>
 </channel>
 </rss>
