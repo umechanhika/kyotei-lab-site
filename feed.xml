@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 10 Dec 2026 06:24:07 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 06:23:13 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【12月11日】今日の競艇AI予想|データ厳選3レースを無料公開(多摩川・芦屋・びわこ)</title>
+    <link>https://kyotei-lab.com/forecast-2026-12-11/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-11/</guid>
+    <pubDate>Fri, 11 Dec 2026 06:23:13 +0900</pubDate>
+    <description>12月11日の競艇(ボートレース)予想。多摩川・芦屋・びわこからデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
+  </item>
   <item>
     <title>【12月10日】今日の競艇AI予想|データ厳選3レースを無料公開(蒲郡・下関)</title>
     <link>https://kyotei-lab.com/forecast-2026-12-10/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/result-2026-11-29/</guid>
     <pubDate>Sun, 29 Nov 2026 23:39:26 +0900</pubDate>
     <description>11月29日の競艇予想の結果は3レース中2的中(回収率80.6%)。全買い目と払戻を包み隠さず公開しています。</description>
-  </item>
-  <item>
-    <title>【11月29日】今日の競艇AI予想|データ厳選3レースを無料公開(宮島・戸田・若松)</title>
-    <link>https://kyotei-lab.com/forecast-2026-11-29/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-11-29/</guid>
-    <pubDate>Sun, 29 Nov 2026 00:55:08 +0900</pubDate>
-    <description>11月29日の競艇(ボートレース)予想。宮島・戸田・若松からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
   </item>
 </channel>
 </rss>
