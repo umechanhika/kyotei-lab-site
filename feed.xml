@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 11 Dec 2026 06:23:13 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 06:23:28 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【12月12日】今日の競艇AI予想|データ厳選3レースを無料公開(浜名湖・住之江・下関)</title>
+    <link>https://kyotei-lab.com/forecast-2026-12-12/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-12/</guid>
+    <pubDate>Sat, 12 Dec 2026 06:23:28 +0900</pubDate>
+    <description>12月12日の競艇(ボートレース)予想。浜名湖・住之江・下関からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
+  </item>
   <item>
     <title>【12月11日】今日の競艇AI予想|データ厳選3レースを無料公開(多摩川・芦屋・びわこ)</title>
     <link>https://kyotei-lab.com/forecast-2026-12-11/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-01/</guid>
     <pubDate>Tue, 01 Dec 2026 00:55:14 +0900</pubDate>
     <description>12月1日の競艇(ボートレース)予想。尼崎・住之江・桐生からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
-  </item>
-  <item>
-    <title>【11月30日】競艇AI予想の答え合わせ — 2/3的中・払戻930円</title>
-    <link>https://kyotei-lab.com/result-2026-11-30/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/result-2026-11-30/</guid>
-    <pubDate>Mon, 30 Nov 2026 23:39:35 +0900</pubDate>
-    <description>11月30日の競艇予想の結果は3レース中2的中(回収率97.8%)。全買い目と払戻を包み隠さず公開しています。</description>
   </item>
 </channel>
 </rss>
