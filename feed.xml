@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Tue, 15 Dec 2026 23:42:10 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:08:28 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【12月16日】今日の競艇AI予想|データ厳選3レースを無料公開(徳山・三国・常滑)</title>
+    <link>https://kyotei-lab.com/forecast-2026-12-16/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-16/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:08:28 +0900</pubDate>
+    <description>12月16日の競艇(ボートレース)予想。徳山・三国・常滑からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
+  </item>
   <item>
     <title>【12月15日】競艇AI予想の答え合わせ — 2/3的中・払戻1,360円</title>
     <link>https://kyotei-lab.com/result-2026-12-15/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-07/</guid>
     <pubDate>Mon, 07 Dec 2026 06:23:21 +0900</pubDate>
     <description>12月7日の競艇(ボートレース)予想。宮島・常滑・蒲郡からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
-  </item>
-  <item>
-    <title>【データで見る競艇】コース別1着率の最新データ(12月版)</title>
-    <link>https://kyotei-lab.com/column-2026-12-07/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/column-2026-12-07/</guid>
-    <pubDate>Mon, 07 Dec 2026 03:12:23 +0900</pubDate>
-    <description>【データで見る競艇】コース別1着率の最新データ(12月版)。ボートレース公式データを機械集計したコラムです。</description>
   </item>
 </channel>
 </rss>
