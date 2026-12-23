@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 23 Dec 2026 01:03:11 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 23:39:51 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【12月23日】競艇AI予想の答え合わせ — 2/3的中・払戻710円</title>
+    <link>https://kyotei-lab.com/result-2026-12-23/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/result-2026-12-23/</guid>
+    <pubDate>Wed, 23 Dec 2026 23:39:51 +0900</pubDate>
+    <description>12月23日の競艇予想の結果は3レース中2的中(回収率58.9%)。全買い目と払戻を包み隠さず公開しています。</description>
+  </item>
   <item>
     <title>【12月23日】今日の競艇AI予想|データ厳選3レースを無料公開(常滑・浜名湖・下関)</title>
     <link>https://kyotei-lab.com/forecast-2026-12-23/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/result-2026-12-14/</guid>
     <pubDate>Tue, 15 Dec 2026 06:26:04 +0900</pubDate>
     <description>12月14日の競艇予想の結果は3レース中2的中(回収率56.7%)。全買い目と払戻を包み隠さず公開しています。</description>
-  </item>
-  <item>
-    <title>【競艇AIのデータ分析】進入が動きやすい競艇場ランキング(12月版)</title>
-    <link>https://kyotei-lab.com/column-2026-12-14/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/column-2026-12-14/</guid>
-    <pubDate>Mon, 14 Dec 2026 16:24:27 +0900</pubDate>
-    <description>【競艇AIのデータ分析】進入が動きやすい競艇場ランキング(12月版)。ボートレース公式データを機械集計したコラムです。</description>
   </item>
 </channel>
 </rss>
