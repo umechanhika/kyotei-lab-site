@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 26 Dec 2026 00:55:20 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 23:40:03 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【12月26日】競艇AI予想の答え合わせ — 4/5的中・払戻410円</title>
+    <link>https://kyotei-lab.com/result-2026-12-26/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/result-2026-12-26/</guid>
+    <pubDate>Sat, 26 Dec 2026 23:40:03 +0900</pubDate>
+    <description>12月26日の競艇予想の結果は5レース中4的中(回収率98.3%)。全買い目と払戻を包み隠さず公開しています。</description>
+  </item>
   <item>
     <title>【12月26日】今日の競艇AI予想|データ厳選9レースを無料公開(福岡・尼崎・三国ほか3場)</title>
     <link>https://kyotei-lab.com/forecast-2026-12-26/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-18/</guid>
     <pubDate>Fri, 18 Dec 2026 00:55:44 +0900</pubDate>
     <description>12月18日の競艇(ボートレース)予想。鳴門・児島からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
-  </item>
-  <item>
-    <title>【12月17日】競艇AI予想の答え合わせ — 1/3的中・払戻1,120円</title>
-    <link>https://kyotei-lab.com/result-2026-12-17/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/result-2026-12-17/</guid>
-    <pubDate>Thu, 17 Dec 2026 23:39:14 +0900</pubDate>
-    <description>12月17日の競艇予想の結果は3レース中1的中(回収率62.2%)。全買い目と払戻を包み隠さず公開しています。</description>
   </item>
 </channel>
 </rss>
