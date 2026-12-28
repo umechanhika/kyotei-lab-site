@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舟券の買い方と点数計算|券種・流し・ボックス・フォーメーション|競艇AIラボ</title>
+<meta name="description" content="買い目が何点になり、いくら掛かるかを、艇番を選ぶだけで数えられます。その下に、7つの券種と、流し・ボックス・フォーメーションの組み方、当たっても損になる買い方の避け方をまとめました。">
+<link rel="canonical" href="https://kyotei-lab.com/betting-guide/">
+<link rel="alternate" type="application/rss+xml" title="競艇AIラボ" href="https://kyotei-lab.com/feed.xml">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#161513">
+<meta property="og:site_name" content="競艇AIラボ">
+<meta property="og:type" content="website">
+<meta property="og:title" content="舟券の買い方と点数計算|券種・流し・ボックス・フォーメーション">
+<meta property="og:description" content="買い目が何点になり、いくら掛かるかを、艇番を選ぶだけで数えられます。その下に、7つの券種と、流し・ボックス・フォーメーションの組み方、当たっても損になる買い方の避け方をまとめました。">
+<meta property="og:url" content="https://kyotei-lab.com/betting-guide/">
+<meta property="og:image" content="https://kyotei-lab.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://kyotei-lab.com/", "name": "\u30c8\u30c3\u30d7", "position": 1}, {"@type": "ListItem", "item": "https://kyotei-lab.com/betting-guide/", "name": "\u821f\u5238\u306e\u8cb7\u3044\u65b9\u3068\u70b9\u6570\u8a08\u7b97|\u5238\u7a2e\u30fb\u6d41\u3057\u30fb\u30dc\u30c3\u30af\u30b9\u30fb\u30d5\u30a9\u30fc\u30e1\u30fc\u30b7\u30e7\u30f3", "position": 2}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PXSQ5PEJ99"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PXSQ5PEJ99');</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zms3o4ms1t");</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brand-logo" src="/assets/logo-header.png" alt="競艇AIラボ" width="139" height="36"></a>
+    <nav class="site-nav" aria-label="メイン">
+      <a href="/forecast/">予想</a>
+      <a href="/today/">本日の開催</a>
+      <a href="/result/">結果</a>
+      <a href="/record/">実績</a>
+      <a href="/racers/">選手</a>
+      <a href="/motors/">モーター</a>
+      <a href="/events/">節</a>
+      <a href="/venues/">場別データ</a>
+      <a href="/column/">コラム</a>
+      <a href="/beginners-guide/">初心者ガイド</a>
+      <a href="/search/">探す</a>
+    </nav>
+  </div>
+</header>
+<main class="site-main">
+<nav class="crumbs" aria-label="現在の位置"><a href="/">トップ</a></nav>
+<article class="post page">
+  <header class="post-header">
+    <h1 class="post-title">舟券の買い方と点数計算|券種・流し・ボックス・フォーメーション</h1>
+  </header>
+  <div class="post-body">
+    <p>買い目が何点になり、いくら掛かるかを、艇番を選ぶだけで数えられます。その下に、7つの券種と、流し・ボックス・フォーメーションの組み方、当たっても損になる買い方の避け方をまとめました。</p>
+<nav class="page-toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#sec-1">点数計算</a></li><li><a href="#sec-2">7つの券種</a></li><li><a href="#sec-3">買い目の組み方と点数の数え方</a></li><li><a href="#sec-4">当たっても損になる買い方を避ける</a></li><li><a href="#sec-5">あわせて読みたい</a></li></ul></nav>
+<h2 id="sec-1">点数計算</h2>
+<p>券種と買い方を選び、艇番に印を付けると、点数と購入金額が出ます。入力した内容はこの端末の中だけで計算し、どこにも送りません。</p>
+<div class="bet-calc">
+<fieldset><legend>券種</legend><label><input type="radio" name="bet-type" value="3連単" data-size="3" data-ordered="1" checked> 3連単</label><label><input type="radio" name="bet-type" value="3連複" data-size="3" data-ordered="0"> 3連複</label><label><input type="radio" name="bet-type" value="2連単" data-size="2" data-ordered="1"> 2連単</label><label><input type="radio" name="bet-type" value="2連複" data-size="2" data-ordered="0"> 2連複</label><label><input type="radio" name="bet-type" value="拡連複(ワイド)" data-size="2" data-ordered="0"> 拡連複(ワイド)</label></fieldset>
+<fieldset><legend>買い方</legend><label><input type="radio" name="bet-method" value="formation" checked> フォーメーション・流し</label><label><input type="radio" name="bet-method" value="box"> ボックス</label></fieldset>
+<fieldset><legend>艇番</legend><div class="bet-row" data-row="0"><span class="bet-row-label"></span><label><input type="checkbox" value="1"> 1</label><label><input type="checkbox" value="2"> 2</label><label><input type="checkbox" value="3"> 3</label><label><input type="checkbox" value="4"> 4</label><label><input type="checkbox" value="5"> 5</label><label><input type="checkbox" value="6"> 6</label></div><div class="bet-row" data-row="1"><span class="bet-row-label"></span><label><input type="checkbox" value="1"> 1</label><label><input type="checkbox" value="2"> 2</label><label><input type="checkbox" value="3"> 3</label><label><input type="checkbox" value="4"> 4</label><label><input type="checkbox" value="5"> 5</label><label><input type="checkbox" value="6"> 6</label></div><div class="bet-row" data-row="2"><span class="bet-row-label"></span><label><input type="checkbox" value="1"> 1</label><label><input type="checkbox" value="2"> 2</label><label><input type="checkbox" value="3"> 3</label><label><input type="checkbox" value="4"> 4</label><label><input type="checkbox" value="5"> 5</label><label><input type="checkbox" value="6"> 6</label></div></fieldset>
+<label class="bet-stake">1点あたりの金額 <input type="number" name="bet-stake" min="100" step="100" value="100" inputmode="numeric"> 円</label>
+<p class="bet-result" aria-live="polite">点数の計算には、ブラウザのスクリプトが必要です。スクリプトを使えないときは、下の「点数の数え方」の式で数えられます。</p>
+</div>
+<h2 id="sec-2">7つの券種</h2>
+<table><thead><tr><th>券種</th><th>当て方</th><th>買い目の総数</th></tr></thead><tbody><tr><td>単勝</td><td>1着の艇を当てる</td><td>6通り</td></tr><tr><td>複勝</td><td>選んだ艇が2着までに入れば当たり</td><td>6通り</td></tr><tr><td>2連単</td><td>1着と2着を着順どおりに当てる</td><td>30通り</td></tr><tr><td>2連複</td><td>1着と2着の2艇を、着順を問わず当てる</td><td>15通り</td></tr><tr><td>拡連複(ワイド)</td><td>選んだ2艇がどちらも3着までに入れば当たり</td><td>15通り</td></tr><tr><td>3連単</td><td>1着・2着・3着を着順どおりに当てる</td><td>120通り</td></tr><tr><td>3連複</td><td>1着・2着・3着の3艇を、着順を問わず当てる</td><td>20通り</td></tr></tbody></table>
+<p>買い目の総数が多い券種ほど当てにくく、当たったときの払戻は大きくなります。複勝と拡連複は、1つのレースに当たりの買い目が複数あります(複勝は2つ、拡連複は3つ)。</p>
+<h2 id="sec-3">買い目の組み方と点数の数え方</h2>
+<h3>流し</h3>
+<p>軸にする艇を決めて、相手を複数選ぶ買い方です。3連単で1号艇を1着に固定し、2着・3着を残りの5艇すべてにすると、5×4で20点になります。相手を3艇に絞れば3×2で6点です。</p>
+<h3>ボックス</h3>
+<p>選んだ艇のすべての並びを買う買い方です。3連単は、3艇なら6点、4艇なら24点、5艇なら60点になります。3連複のボックスは、3艇なら1点、4艇なら4点、5艇なら10点です。</p>
+<h3>フォーメーション</h3>
+<p>1着・2着・3着のそれぞれに、入れる艇を別々に決める買い方です。「1着に1、2着に2・3・4、3着に2・3・4」なら6点になります。同じ艇が2度入る並びは買い目にならないので、3×3の9通りから3通りを除きます。「1着に1・2、2着に1・2・3、3着に1・2・3・4」なら8点です。</p>
+<h2 id="sec-4">当たっても損になる買い方を避ける</h2>
+<p>買い目を増やすと当たりやすくなりますが、払戻が購入金額を下回ることがあります。たとえば1点100円で6点(600円)を買い、当たった買い目のオッズが4.5倍なら、払戻は450円で150円の損です。</p>
+<p>同じ金額ずつ買うときは、<strong>点数より低いオッズの買い目を入れない</strong>のが目安です。6点なら、6.0倍に届かない買い目が当たると損になります。上の点数計算は、この境目のオッズも出します。</p>
+<p>オッズが低い買い目を外せないときは、点数を減らすか、その買い目だけ金額を増やします。オッズは締切まで動くので、買う直前の数字で確かめてください。</p>
+<h2 id="sec-5">あわせて読みたい</h2>
+<p><a href="/beginners-guide/">競艇初心者ガイド</a> / <a href="/glossary/">用語集</a> / <a href="/today/">本日の開催一覧</a> / <a href="/record/">予想実績(累計)</a></p>
+<p>舟券は20歳になってから。余裕のある資金の範囲で、1日の上限額を決めてから購入してください。</p>
+
+  </div>
+</article>
+<script defer src="/assets/bet-calc.js"></script></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-name">競艇AIラボ</p>
+    <p class="footer-note">予想はボートレースの公開データを機械的に分析したエンターテインメントで、的中や利益を約束するものではありません。舟券の購入は20歳以上の方が、ご自身の判断と余裕資金の範囲で。</p>
+    <p class="footer-note">ギャンブルへののめり込みで悩んでいる方は、ギャンブル依存症予防回復支援センターの相談電話 <a href="tel:0120683705">0120-683-705</a>(24時間・年中無休、通話料と相談料は無料)へ。<a href="https://www.gaprsc.or.jp/" rel="noopener">窓口の案内</a></p>
+    <nav aria-label="フッター">
+      <a href="/about/">運営者情報</a>
+      <a href="/contact/">お問い合わせ・ご意見箱</a>
+      <a href="/disclaimer/">免責事項</a>
+      <a href="/privacy-policy/">プライバシーポリシー</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+    <p class="copyright">&copy; 2026 競艇AIラボ</p>
+  </div>
+</footer>
+</body>
+</html>

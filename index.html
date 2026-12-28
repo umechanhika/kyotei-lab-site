@@ -33,11 +33,16 @@
     <a class="brand" href="/"><img class="brand-logo" src="/assets/logo-header.png" alt="競艇AIラボ" width="139" height="36"></a>
     <nav class="site-nav" aria-label="メイン">
       <a href="/forecast/">予想</a>
+      <a href="/today/">本日の開催</a>
       <a href="/result/">結果</a>
       <a href="/record/">実績</a>
+      <a href="/racers/">選手</a>
+      <a href="/motors/">モーター</a>
+      <a href="/events/">節</a>
       <a href="/venues/">場別データ</a>
       <a href="/column/">コラム</a>
       <a href="/beginners-guide/">初心者ガイド</a>
+      <a href="/search/">探す</a>
     </nav>
   </div>
 </header>
@@ -61,17 +66,17 @@
   </table>
   <p class="today-link"><a href="/forecast-2026-12-28/">買い目と根拠を読む</a></p>
   <p class="yesterday">
-    <span class="label">12月27日(日)の結果</span>
-    <a href="/result-2026-12-27/">3/6的中・払戻460円</a>
+    <span class="label">12月28日(月)の結果</span>
+    <a href="/result-2026-12-28/">4/6的中・払戻270円</a>
   </p>
 </section>
 
 <section class="record-strip" aria-labelledby="record-heading">
   <h2 id="record-heading">直近30日の実績</h2>
   <dl>
-    <div><dt>予想</dt><dd class="num">96<small>レース</small></dd></div>
-    <div><dt>的中</dt><dd class="num">54<small>レース(56.2%)</small></dd></div>
-    <div><dt>回収率</dt><dd class="num">98.8<small>%</small></dd></div>
+    <div><dt>予想</dt><dd class="num">102<small>レース</small></dd></div>
+    <div><dt>的中</dt><dd class="num">58<small>レース(56.9%)</small></dd></div>
+    <div><dt>回収率</dt><dd class="num">99.2<small>%</small></dd></div>
   </dl>
   <p class="note">公開した買い目を1点100円で買った場合の換算。外れた日も除かずに集計しています(荒れ注意は買い目が無いので対象外)。<a href="/record/">種類別・月別の実績</a></p>
 </section>
@@ -85,7 +90,7 @@
         <tr class="day-start">
           <th scope="row">12/28(月)</th>
           <td><a href="/forecast-2026-12-28/">宮島・戸田・大村ほか4場</a></td>
-          <td class="result"><span class="pending">結果待ち</span></td>
+          <td class="result"><a href="/result-2026-12-28/">4/6的中 270円</a></td>
         </tr>
         <tr class="column-row">
           <th scope="row"></th>
@@ -130,6 +135,18 @@
     <p class="more"><a href="/forecast/">予想の一覧</a><a href="/result/">結果の一覧</a><a href="/column/">コラムの一覧</a></p>
   </section>
 
+  <section class="venues" aria-labelledby="hubs-heading">
+    <h2 id="hubs-heading">データで調べる</h2>
+    <p class="note">公式データから機械的に集計したページです。調べたいことから選べます。</p>
+    <dl class="region-list hub-list">
+      <div><dt>今日のレース</dt><dd><a href="/today/">本日の開催一覧</a><a href="/race-tendency/">本日の固いレース・荒れやすいレース</a></dd></div>
+      <div><dt>選手</dt><dd><a href="/racers/">選手データの一覧</a><a href="/favorites/">お気に入り選手の出走予定</a><a href="/border/">級別審査のボーダー争い</a><a href="/prize-ranking/">獲得賞金ランキングとグランプリ出場争い</a></dd></div>
+      <div><dt>節・大会</dt><dd><a href="/events/">SG・G1など節ごとのデータ</a><a href="/winners/">優勝戦の結果と優勝者一覧</a><a href="/schedule/">SG・G1・G2・G3の年間スケジュール</a></dd></div>
+      <div><dt>モーター</dt><dd><a href="/motors/">モーターデータの一覧</a></dd></div>
+      <div><dt>買い方</dt><dd><a href="/betting-guide/">舟券の買い方と点数計算</a></dd></div>
+    </dl>
+  </section>
+
   <section class="venues" aria-labelledby="venues-heading">
     <h2 id="venues-heading">場別データ</h2>
     <p class="note">コース別1着率・進入・配当の傾向。公式データから毎月集計しています。</p>
@@ -141,7 +158,7 @@
       <div><dt>中国</dt><dd><a href="/venue-kojima/">児島</a><a href="/venue-miyajima/">宮島</a><a href="/venue-tokuyama/">徳山</a><a href="/venue-shimonoseki/">下関</a></dd></div>
       <div><dt>九州</dt><dd><a href="/venue-wakamatsu/">若松</a><a href="/venue-ashiya/">芦屋</a><a href="/venue-fukuoka/">福岡</a><a href="/venue-karatsu/">唐津</a><a href="/venue-omura/">大村</a></dd></div>
     </dl>
-    <p class="more"><a href="/venues/">全24場を並べて比べる</a><a href="/racers/">選手データの一覧</a><a href="/motors/">モーターデータの一覧</a><a href="/events/">SG・G1など節ごとのデータ</a></p>
+    <p class="more"><a href="/venues/">全24場を並べて比べる</a></p>
   </section>
 </div>
 
@@ -151,7 +168,10 @@
   <div class="wrap">
     <p class="footer-name">競艇AIラボ</p>
     <p class="footer-note">予想はボートレースの公開データを機械的に分析したエンターテインメントで、的中や利益を約束するものではありません。舟券の購入は20歳以上の方が、ご自身の判断と余裕資金の範囲で。</p>
+    <p class="footer-note">ギャンブルへののめり込みで悩んでいる方は、ギャンブル依存症予防回復支援センターの相談電話 <a href="tel:0120683705">0120-683-705</a>(24時間・年中無休、通話料と相談料は無料)へ。<a href="https://www.gaprsc.or.jp/" rel="noopener">窓口の案内</a></p>
     <nav aria-label="フッター">
+      <a href="/about/">運営者情報</a>
+      <a href="/contact/">お問い合わせ・ご意見箱</a>
       <a href="/disclaimer/">免責事項</a>
       <a href="/privacy-policy/">プライバシーポリシー</a>
       <a href="/feed.xml">RSS</a>

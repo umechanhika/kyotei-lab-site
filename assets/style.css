@@ -4,6 +4,8 @@
    琥珀=ロゴと要点、赤=的中、艇色=買い目と艇番。 */
 :root {
   --paper: #f7f5f0;
+  --paper-clear: rgba(247, 245, 240, 0);
+  --edge-shade: rgba(0, 0, 0, .16);
   --ink: #1b1a17;
   --sub: #5d5850;
   --faint: #8a847a;
@@ -23,6 +25,8 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: #151412;
+    --paper-clear: rgba(21, 20, 18, 0);
+    --edge-shade: rgba(0, 0, 0, .6);
     --ink: #ebe8e1;
     --sub: #aaa398;
     --faint: #847d72;
@@ -63,7 +67,35 @@ img { max-width: 100%; height: auto; }
   .site-header .wrap { flex-wrap: wrap; padding-bottom: 0; }
   .site-nav { margin-left: 0; width: 100%; overflow-x: auto; scrollbar-width: none; gap: 0 14px; padding-bottom: 2px; font-size: .86rem; }
   .site-nav::-webkit-scrollbar { display: none; }
+  /* 右へ続きがあることが分かるよう、右端を薄くする */
+  .site-nav { padding-right: 28px; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
 }
+/* 絞り込みで隠す表・見出し・行。表は display を指定しているので、hidden 属性を優先させる */
+.post-body [hidden] { display: none !important; }
+.list-filter label { display: block; font-size: .88rem; color: var(--sub); margin: 0 0 12px; }
+.list-filter input { display: block; width: 100%; max-width: 28em; margin-top: 4px; padding: 8px 10px; font-size: 1rem; border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--paper); color: var(--ink); }
+.list-filter-status { font-size: .88rem; color: var(--sub); margin: -4px 0 12px; min-height: 1.2em; }
+.post-body details.list-all summary { cursor: pointer; margin: 8px 0; }
+.post-body details.month-fold { border-bottom: 1px solid var(--rule); }
+.post-body details.month-fold summary { margin: 0; padding: 11px 0; font-weight: 800; }
+.post-body details.month-fold[open] { padding-bottom: 6px; }
+/* お気に入り選手(ボタンは favorites.js が作る) */
+.fav-toggle { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 0 0 16px; font-size: .92rem; }
+.fav-button, .fav-remove { font: inherit; padding: 6px 12px; border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--paper); color: var(--ink); cursor: pointer; }
+.fav-remove { padding: 2px 8px; font-size: .85rem; }
+.bet-calc { margin: 0 0 20px; padding: 14px 16px; border: 1px solid var(--rule-strong); border-radius: 6px; background: var(--paper); }
+.bet-calc fieldset { border: 0; padding: 0; margin: 0 0 12px; }
+.bet-calc legend { padding: 0; font-size: .88rem; color: var(--sub); }
+.bet-calc label { display: inline-block; margin: 4px 14px 4px 0; }
+.bet-row-label { display: inline-block; min-width: 4.5em; font-weight: 700; }
+.bet-calc input[type="number"] { width: 7em; padding: 6px 8px; font-size: 1rem; border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--paper); color: var(--ink); }
+.bet-result { margin: 8px 0 0; font-weight: 700; }
+.fav-note { font-size: .92rem; color: var(--sub); margin: 0 0 12px; }
+/* お気に入りの表は節の名前が長いので、予定の列だけ折り返す(外すボタンを画面内に収める) */
+.fav-list ~ table td:nth-child(3) { white-space: normal; min-width: 11em; }
+.crumbs { font-size: .82rem; color: var(--sub); margin: 0 0 6px; }
+.crumbs a { color: var(--sub); }
+.crumbs span { margin: 0 .45em; }
 
 /* ---------- 紙面 ---------- */
 .site-main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 56px; }
@@ -115,6 +147,8 @@ h1, h2, h3 { line-height: 1.4; letter-spacing: .01em; }
 .region-list div { display: grid; grid-template-columns: 3em 1fr; gap: 0 10px; padding: 6px 0; border-top: 1px solid var(--rule); }
 .region-list dt { font-size: .82rem; color: var(--sub); padding-top: 2px; }
 .region-list dd { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.hub-list div { grid-template-columns: 5.6em 1fr; }
+.hub-list dd { gap: 4px 16px; }
 .first-visit { margin: 36px 0 0; padding-top: 12px; border-top: 1px solid var(--rule); font-size: .92rem; color: var(--sub); }
 
 /* ---------- 記事・固定ページ ---------- */
@@ -135,10 +169,34 @@ h1, h2, h3 { line-height: 1.4; letter-spacing: .01em; }
 .post-body li { margin: 4px 0; }
 
 .post-body table { border-collapse: collapse; width: 100%; font-size: .9rem; display: block; overflow-x: auto; white-space: nowrap; margin: 8px 0 14px; font-variant-numeric: tabular-nums; -webkit-overflow-scrolling: touch; }
-.post-body th, .post-body td { border-bottom: 1px solid var(--rule); padding: 6px 14px 6px 0; text-align: left; background: var(--paper); }
+.post-body th, .post-body td { border-bottom: 1px solid var(--rule); padding: 6px 14px 6px 0; text-align: left; }
+/* 横に続きがある表は、右端に薄い影を出す(端まで送ると消える)。固定している 1 列目だけ地の色を塗る */
+.post-body table { background:
+  linear-gradient(to left, var(--paper) 30%, var(--paper-clear)) right center / 36px 100% no-repeat local,
+  linear-gradient(to left, var(--edge-shade), rgba(0, 0, 0, 0)) right center / 12px 100% no-repeat scroll; }
+.post-body th:first-child, .post-body td:first-child { background: var(--paper); }
 .post-body thead th { border-bottom: 2px solid var(--rule-strong); font-size: .8rem; font-weight: 700; color: var(--sub); }
 .post-body tfoot th, .post-body tfoot td { border-top: 2px solid var(--rule-strong); font-weight: 800; }
 .post-body th:first-child, .post-body td:first-child { position: sticky; left: 0; z-index: 1; }
+
+/* 年ごとに 1 行の細い表(年別の優勝回数・級別の推移)。縦に長くなるので、行を横にも並べる */
+.post-body table.year-grid { white-space: normal; overflow-x: visible; }
+.post-body table.year-grid thead, .post-body table.year-grid tbody { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.2em, 1fr)); gap: 0 14px; }
+.post-body table.year-grid tr { display: grid; grid-template-columns: 3.9em 1fr; }
+.post-body table.year-grid thead tr:not(:first-child) { display: none; }
+.post-body table.year-grid th, .post-body table.year-grid td { position: static; padding-right: 4px; }
+.post-body table.year-grid-klass thead, .post-body table.year-grid-klass tbody { grid-template-columns: repeat(auto-fill, minmax(10.4em, 1fr)); }
+.post-body table.year-grid-klass tr { grid-template-columns: 3.9em 2.6em 1fr; }
+/* 級別の推移は見出しの文字が列より長い。見出しは 1 行の凡例(年・前期・後期の順)として表の上に出す */
+.post-body table.year-grid-klass thead { display: block; }
+.post-body table.year-grid-klass thead tr { display: flex; gap: 12px; white-space: nowrap; }
+
+/* 長いページの冒頭に出す、見出しへの移動(本文の h2 から組み立て時に作る) */
+.page-toc { margin: 4px 0 26px; padding: 10px 0 4px; border-top: 2px solid var(--rule-strong); border-bottom: 1px solid var(--rule); }
+.page-toc p { margin: 0 0 6px; font-size: .78rem; font-weight: 700; color: var(--sub); }
+.post-body .page-toc ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 18px; margin: 0; padding: 0; }
+.post-body .page-toc li { margin: 0; }
+.page-toc a { display: inline-block; padding: 7px 0; font-size: .9rem; font-weight: 700; }
 
 .post-nav { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 28px 0 0; padding-top: 12px; border-top: 3px solid var(--rule-strong); font-size: .95rem; font-weight: 700; }
 
