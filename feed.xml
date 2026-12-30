@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 30 Dec 2026 23:39:41 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 00:56:05 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【12月31日】今日の競艇AI予想|データ厳選9レースを無料公開(唐津・常滑・宮島ほか3場)</title>
+    <link>https://kyotei-lab.com/forecast-2026-12-31/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-31/</guid>
+    <pubDate>Thu, 31 Dec 2026 00:56:05 +0900</pubDate>
+    <description>12月31日の競艇(ボートレース)予想。唐津・常滑・宮島ほか3場から9レースを「本命」「混戦」「荒れ注意」に分けて選び、買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
+  </item>
   <item>
     <title>【12月30日】競艇AI予想の答え合わせ — 4/6的中・払戻2,230円</title>
     <link>https://kyotei-lab.com/result-2026-12-30/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/result-2026-12-22/</guid>
     <pubDate>Tue, 22 Dec 2026 23:39:42 +0900</pubDate>
     <description>12月22日の競艇予想の結果は3レース中2的中(回収率66.1%)。全買い目と払戻を包み隠さず公開しています。</description>
-  </item>
-  <item>
-    <title>【12月22日】今日の競艇AI予想|データ厳選3レースを無料公開(芦屋・児島・下関)</title>
-    <link>https://kyotei-lab.com/forecast-2026-12-22/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-22/</guid>
-    <pubDate>Tue, 22 Dec 2026 00:55:31 +0900</pubDate>
-    <description>12月22日の競艇(ボートレース)予想。芦屋・児島・下関からデータで厳選した3レースの3連単買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
   </item>
 </channel>
 </rss>
