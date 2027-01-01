@@ -5,8 +5,15 @@
   <link>https://kyotei-lab.com/</link>
   <description>公式データだけで競艇(ボートレース)をAIが機械的に予想し、買い目・根拠・実績を無料で公開。的中率・回収率は盛らずにそのまま開示します。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 01 Jan 2027 23:40:04 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 00:55:25 +0900</lastBuildDate>
   <atom:link href="https://kyotei-lab.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>【1月2日】今日の競艇AI予想|データ厳選9レースを無料公開(唐津・住之江・常滑ほか4場)</title>
+    <link>https://kyotei-lab.com/forecast-2027-01-02/</link>
+    <guid isPermaLink="true">https://kyotei-lab.com/forecast-2027-01-02/</guid>
+    <pubDate>Sat, 02 Jan 2027 00:55:25 +0900</pubDate>
+    <description>1月2日の競艇(ボートレース)予想。唐津・住之江・常滑ほか4場から9レースを「本命」「混戦」「荒れ注意」に分けて選び、買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
+  </item>
   <item>
     <title>【1月1日】競艇AI予想の答え合わせ — 3/5的中・払戻230円</title>
     <link>https://kyotei-lab.com/result-2027-01-01/</link>
@@ -139,13 +146,6 @@
     <guid isPermaLink="true">https://kyotei-lab.com/forecast-2026-12-24/</guid>
     <pubDate>Thu, 24 Dec 2026 06:11:04 +0900</pubDate>
     <description>12月24日の競艇(ボートレース)予想。三国・津・尼崎ほか4場から9レースを「本命」「混戦」「荒れ注意」に分けて選び、買い目と根拠を無料で公開。外れた日も含めて実績を毎日公開中。</description>
-  </item>
-  <item>
-    <title>【競艇AIのデータ分析】スタートが早い競艇場ランキング(12月版)</title>
-    <link>https://kyotei-lab.com/column-2026-12-24/</link>
-    <guid isPermaLink="true">https://kyotei-lab.com/column-2026-12-24/</guid>
-    <pubDate>Thu, 24 Dec 2026 06:08:21 +0900</pubDate>
-    <description>【競艇AIのデータ分析】スタートが早い競艇場ランキング(12月版)。ボートレース公式データを機械集計したコラムです。</description>
   </item>
 </channel>
 </rss>
