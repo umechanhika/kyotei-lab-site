@@ -152,7 +152,7 @@ h1 { text-wrap: balance; word-break: auto-phrase; }
 
 /* ---------- トップ: 今日の予想 ---------- */
 /* 広い画面では、今日の予想の右に実績を並べる */
-.lead { margin: 0 0 32px; }
+.lead { margin: 0 0 56px; }
 @media (min-width: 960px) {
   .lead { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 0 40px; align-items: start; }
   .lead .today { margin-bottom: 0; }
@@ -193,9 +193,32 @@ h1 { text-wrap: balance; word-break: auto-phrase; }
   .record-strip dd { display: flex; align-items: baseline; gap: 4px; text-align: right; }
 }
 
+/* 次に締め切るレースの枠(next-deadline.js が表の前に足す。docs/PLAN_NEXT_DEADLINE.md)。数字の要点なので面にする。
+   残り時間は情報で、最初から正しい値が出る(数え上げの演出ではない)。色の変化に動きは付けない。 */
+.next-race { margin: 0 0 18px; padding: 14px 16px 16px; border: 1px solid var(--rule); border-radius: var(--radius-s); background: var(--panel); }
+.next-race p { margin: 0; }
+.nr-label { font-size: .82rem; font-weight: 800; letter-spacing: .08em; color: var(--sub); }
+.nr-race { margin-top: 2px; font-size: 1.45rem; font-weight: 800; line-height: 1.25; }
+.nr-race .tag { vertical-align: .2em; margin-left: 6px; }
+.nr-name { min-height: 1.5em; font-size: .92rem; color: var(--sub); }
+.next-race .nr-clock { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 14px; margin-top: 10px; }
+.nr-deadline { font-size: .92rem; color: var(--sub); }
+.nr-deadline b { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.nr-left { font-size: .92rem; font-weight: 700; white-space: nowrap; }
+.nr-left b { font-size: 2.3rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.next-race.soon .nr-left b { color: var(--hit); }
+.next-race .nr-go { margin-top: 12px; }
+.next-race .nr-go a { white-space: nowrap; }
+/* 全レースの締切後は、残り時間とボタンを出さない(上の並べ方の指定より後ろに置く) */
+.next-race .nr-clock[hidden], .next-race .nr-go[hidden] { display: none; }
+.race-table tr.closed td, .race-table tr.closed td a { color: var(--faint); }
+.race-table tr.closed td:nth-child(2)::after { content: "締切済"; margin-left: 8px; font-size: .72rem; white-space: nowrap; }
+.race-table tr.next td { font-weight: 800; background: var(--mark-bg); }
+
 /* ---------- トップ: 2 段組 ---------- */
-.columns { display: grid; grid-template-columns: 1.35fr 1fr; gap: 0 40px; }
-@media (max-width: 860px) { .columns { grid-template-columns: 1fr; gap: 28px; } }
+/* 節の前の余白は、記事の見出しの前(56px)と同じにする(docs/PLAN_SECTION_RULES.md) */
+.columns { display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px 40px; }
+@media (max-width: 860px) { .columns { grid-template-columns: 1fr; } }
 .day-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .day-table th { text-align: left; font-weight: 700; white-space: nowrap; width: 8.2em; padding: 7px 8px 7px 0; vertical-align: baseline; font-variant-numeric: tabular-nums; }
 .day-table td { padding: 7px 8px 7px 0; vertical-align: baseline; }
@@ -284,6 +307,10 @@ h1 { text-wrap: balance; word-break: auto-phrase; }
 .post-body .lane-table td.lane-4 { background: var(--boat-4-bg); color: var(--boat-4-fg); }
 .post-body .lane-table td.lane-5 { background: var(--boat-5-bg); color: var(--boat-5-fg); }
 .post-body .lane-table td.lane-6 { background: var(--boat-6-bg); color: var(--boat-6-fg); }
+/* 締め切ったレースの行(runs-closed.js が付ける。docs/PLAN_MOTOR_RANK_RUNS.md)。色を薄くし、締切の下に言葉を添える */
+.post-body .lane-table tr.closed td:not(.lane), .post-body .lane-table tr.closed td:not(.lane) a, .post-body .lane-table tr.closed td:not(.lane) small { color: var(--faint); }
+.post-body .lane-table tr.closed td.lane { opacity: .45; }
+.post-body .lane-table tr.closed td:last-child::after { content: "締切済"; display: block; font-size: .7rem; line-height: 1.3; }
 .lane-table td.best span { margin-right: -4px; padding: 2px 4px; border-radius: 3px; background: var(--mark-bg); font-weight: 800; }
 .post-body .hero .hero-rider { margin: 0; padding: 0 14px 10px; font-size: .8rem; color: var(--sub); }
 .hero-rider b { margin-right: 2px; font-size: 1.2rem; color: var(--ink); }
@@ -325,6 +352,31 @@ h1 { text-wrap: balance; word-break: auto-phrase; }
 .post-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; padding-top: 14px; border-top: 3px solid var(--rule-strong); font-size: .88rem; }
 
 /* 場別ページ冒頭の要点(本文 HTML 側が出す) */
+/* 予想実績: 直近の当たり外れ(docs/PLAN_RECORD_FORM.md)。冒頭の枠の中に、1 レース 1 印で日ごとに並べる。
+   色は的中の赤だけ。動きは付けない */
+.post-body .form-score { margin: 0; white-space: nowrap; font-size: .8rem; color: var(--sub); }
+.form-score b { margin: 0 1px 0 2px; font-size: 1.45rem; line-height: 1.25; color: var(--ink); font-variant-numeric: tabular-nums; }
+.post-body .hero .form-lead, .post-body .hero .form-foot { font-size: .8rem; color: var(--sub); }
+.post-body .hero .form-foot { margin-top: 10px; }
+.post-body .form-days { list-style: none; margin: 10px 0 0; padding: 0; border-top: 1px solid var(--rule); }
+.post-body .form-days li { display: grid; grid-template-columns: 6.6em 1fr auto; align-items: center; gap: 8px; margin: 0; padding: 8px 14px; border-bottom: 1px solid var(--rule); font-size: .86rem; }
+.fm-row { display: flex; flex-wrap: wrap; gap: 5px; }
+.fm { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: .8rem; line-height: 1; color: var(--sub); }
+.fm.hit { background: var(--hit); }
+.fm.miss, .fm.void { border: 1px solid var(--rule); }
+.fm.miss::before { content: "×"; }
+.fm.void::before { content: "－"; }
+.form-n { font-size: .8rem; color: var(--sub); font-variant-numeric: tabular-nums; }
+.post-body .hero .form-best { margin-top: 16px; font-size: .8rem; font-weight: 700; color: var(--sub); }
+.form-ticket { padding: 8px 14px 4px; }
+/* 幅の狭い端末でも、1 日 6 レースの印を 1 行に収める */
+@media (max-width: 360px) {
+  .post-body .hero[data-form] h2 { font-size: 1.2rem; }
+  .post-body .form-days li { grid-template-columns: 6.2em 1fr auto; gap: 6px; }
+  .fm-row { gap: 3px; }
+  .fm { width: 18px; height: 18px; font-size: .68rem; }
+}
+
 .keyfacts { display: grid; grid-template-columns: repeat(3, 1fr); margin: 4px 0 22px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--panel); overflow: hidden; }
 .keyfact { display: flex; flex-direction: column; padding: 10px 12px 12px; }
 .keyfact + .keyfact { border-left: 1px solid var(--rule); }
@@ -357,6 +409,10 @@ h1 { text-wrap: balance; word-break: auto-phrase; }
 .copyright { margin: 10px 0 0; }
 .post-body .pick { background: var(--mark-bg); border-left: 4px solid var(--mark); border-radius: 0 var(--radius-s) var(--radius-s) 0; padding: 12px 14px 2px; margin: 10px 0 14px; }
 .post-body .pick p:first-child { font-weight: 700; }
+/* 予想記事の導入文の下の、読み方への案内。本文より控えめにする */
+.post-body .first-read { font-size: .92rem; color: var(--sub); }
+/* 初心者ガイドの見本(予想記事の1レースぶん)。本文の説明と区切る */
+.post-body .sample { border: 1px dashed var(--rule); border-radius: var(--radius-s); padding: 4px 12px; margin: 14px 0 22px; }
 .post-body .result-summary { font-size: 1.08rem; }
 .day-brief thead th { font-size: .78rem; font-weight: 600; color: var(--sub); padding: 0 8px 4px 0; border-bottom: 1px solid var(--sub); width: auto; }
 .day-brief th[scope="row"] { width: 4.6em; padding-right: 6px; }
