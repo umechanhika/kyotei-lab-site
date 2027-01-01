@@ -2,6 +2,7 @@
    紙の競艇新聞・出走表のように、罫線と文字の強弱で整理する。
    節は前の余白と見出しの大きさで区切る。横の罫線は表の中に使い、表の見出しと合計の線は細く薄くする(docs/PLAN_SECTION_RULES.md)。
    最も濃い罫線は、記事末の関連リンクとフッターの上だけ。面(白地・細枠・小さな角丸)を使うのは、数字の要点・買い目・押せるものだけ。影は使わない。
+   例外は結果記事の的中の券だけ: 舟券の形を借りた絵なので、影・わずかな傾き・地模様を使う。ほかの部品へは広げない(docs/PLAN_HIT_TICKET.md)。
    節ページの冒頭の枠(その日のメインレース)も数字の要点なので面にする。中の6艇は表で、線と数字の揃え方は他の表と同じ(docs/PLAN_EVENT_HERO.md)。
    色は意味のあるところだけ: 琥珀=ロゴと要点、赤=的中、艇色=買い目と艇番。
    文字の濃さは 3 段階(本文・補足・薄い)。動きは色と位置の短い変化だけで、動きを減らす設定では止める。
@@ -363,3 +364,52 @@ h1 { text-wrap: balance; word-break: auto-phrase; }
 .day-brief .pending { color: var(--faint); font-size: .86rem; }
 .day-brief tr.column-row td { padding-top: 0; font-size: .9rem; }
 .day-brief .kind { color: var(--sub); font-size: .8rem; margin-right: 8px; }
+
+/* 結果記事の的中の券(docs/PLAN_HIT_TICKET.md)。舟券の形を借りた絵なので、影・わずかな傾き・地模様を
+   この部品に限って使う。紙は配色(明・暗)によらず白。大きさは置かれた幅に合わせて縮む */
+.ticket-wrap { container-type: inline-size; max-width: 520px; margin: 18px 0 14px; padding: 2px 3px 12px; }
+.ticket { --tk: #141414; --tk-red: #b3261e; position: relative; display: grid; grid-template-columns: 37% 1.3em 1fr; column-gap: .45em;
+  padding: .62em .75em .55em; font-size: 16px; font-size: min(16px, 4.47cqw); line-height: 1.2; color: var(--tk); white-space: nowrap;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic", Meiryo, sans-serif;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='11'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .4  0 0 0 0 .45  0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='44'%3E%3Cg fill='%23f3b9cf' opacity='.3'%3E%3Cellipse cx='12' cy='11' rx='9' ry='6'/%3E%3Crect x='26' y='7' width='46' height='8' rx='4' transform='skewX(-14)' /%3E%3Cellipse cx='87' cy='33' rx='9' ry='6'/%3E%3Crect x='104' y='29' width='46' height='8' rx='4' transform='skewX(-14)'/%3E%3C/g%3E%3C/svg%3E"), #fcfcfb; border-radius: 2px; transform: rotate(-.6deg);
+  box-shadow: 0 0 0 .5px rgba(0, 0, 0, .18), 0 1px 1.5px rgba(0, 0, 0, .3), 0 9px 16px -4px rgba(0, 0, 0, .3); }
+.ticket span, .ticket i, .ticket em, .ticket b, .ticket small { font-style: normal; }
+.ticket small { color: inherit; }
+.tk-left { grid-column: 1; grid-row: 1 / 3; min-width: 0; }
+.tk-left > span { display: block; }
+.tk-venue { font-weight: 900; font-size: 1.55em; line-height: 1; transform: scaleX(1.2) skewX(-10deg); transform-origin: left; }
+.tk-left > .tk-org { display: inline-block; margin-top: .4em; padding: .08em .35em .08em .2em; border: .08em solid var(--tk); font-weight: 700; font-size: .86em; }
+.tk-org small { display: inline-block; margin-right: .2em; font-size: .56em; line-height: 1; vertical-align: .1em; }
+.tk-race { margin-top: .2em; font-size: 1.05em; letter-spacing: .04em; transform: skewX(-10deg); transform-origin: left; }
+.tk-meta { margin-top: .5em; font-size: .58em; line-height: 1.45; }
+.tk-pay { margin-top: .55em; color: var(--tk-red); font-weight: 900; font-size: .7em; }
+.tk-pay b { display: inline-block; font-size: 1.8em; transform: skewX(-10deg); }
+.tk-kind { grid-column: 2; grid-row: 1; align-self: start; padding: .1em 0; border: .09em solid var(--tk); background: #fcfcfb; font-size: .98em; line-height: 1.1; text-align: center; }
+.tk-kind span { display: block; }
+.tk-rows { grid-column: 3; grid-row: 1; min-width: 0; }
+.tk-title { display: block; height: 1.8em; overflow: hidden; padding-left: .3em; font-size: .66em; line-height: 1.7; letter-spacing: .06em; }
+.tk-row { display: flex; align-items: center; height: 1.44em; }
+.tk-row.hit { outline: .14em solid #d7263d; margin: 0 -.2em; padding: 0 .2em; }
+.tk-combo { display: inline-flex; align-items: center; gap: .3em; padding-left: .2em; font-weight: 900; font-size: 1.2em; line-height: 1; }
+.tk-combo i { display: inline-block; min-width: .7em; text-align: center; line-height: .95; border-bottom: .16em solid var(--c); transform: skewX(-10deg); }
+.tk-combo .b1 { --c: #fcfcfb; box-shadow: 0 .06em 0 0 var(--tk); }
+.tk-combo .b2 { --c: var(--boat-2-bg); }
+.tk-combo .b3 { --c: var(--boat-3-bg); }
+.tk-combo .b4 { --c: var(--boat-4-bg); }
+.tk-combo .b5 { --c: var(--boat-5-bg); }
+.tk-combo .b6 { --c: var(--boat-6-bg); }
+.tk-combo em { font-size: .4em; }
+/* 印は入るだけを丸ごと見せる(折り返した 2 行目から下を隠すので、途中で切れた印が出ない) */
+.tk-fill { flex: 1 1 0; min-width: 0; height: 1.2em; margin: 0 .3em 0 .5em; overflow: hidden; white-space: normal; word-break: break-all; text-align: right; font-size: .5em; line-height: 1.2; letter-spacing: .42em; }
+.tk-amt { font-weight: 700; font-size: 1.02em; line-height: 1; letter-spacing: .03em; }
+.tk-amt small { margin-left: .15em; font-size: .66em; font-weight: 500; }
+.tk-total { grid-column: 2 / 4; grid-row: 2; display: flex; align-items: center; margin-top: .1em; }
+.tk-total .tk-fill { flex: 0 1 4.6em; }
+.tk-total .tk-fill:first-of-type { flex-grow: 1; }
+.tk-lbl { margin-left: auto; font-size: .74em; }
+.tk-code { grid-column: 1 / -1; margin-top: .5em; padding-left: 1.2em; font: 500 .74em ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; letter-spacing: .04em; }
+.tk-bar { grid-column: 1 / -1; height: 1.9em; margin: .2em 4.8em 0 .9em; background: repeating-linear-gradient(90deg, #111 0.00em 0.10em, transparent 0.10em 0.15em, #111 0.15em 0.30em, transparent 0.30em 0.40em, #111 0.40em 0.45em, transparent 0.45em 0.50em, #111 0.50em 0.55em, transparent 0.55em 0.60em, #111 0.60em 0.65em, transparent 0.65em 0.75em, #111 0.75em 0.80em, transparent 0.80em 0.85em, #111 0.85em 0.90em, transparent 0.90em 0.95em, #111 0.95em 1.10em, transparent 1.10em 1.15em, #111 1.15em 1.20em, transparent 1.20em 1.25em, #111 1.25em 1.40em, transparent 1.40em 1.45em, #111 1.45em 1.50em, transparent 1.50em 1.55em, #111 1.55em 1.60em, transparent 1.60em 1.70em, #111 1.70em 1.85em, transparent 1.85em 1.90em, #111 1.90em 1.95em, transparent 1.95em 2.00em, #111 2.00em 2.05em, transparent 2.05em 2.10em, #111 2.10em 2.25em, transparent 2.25em 2.30em, #111 2.30em 2.35em, transparent 2.35em 2.45em, #111 2.45em 2.55em, transparent 2.55em 2.65em, #111 2.65em 2.70em, transparent 2.70em 2.75em, #111 2.75em 2.80em, transparent 2.80em 2.85em, #111 2.85em 2.90em, transparent 2.90em 3.00em); }
+.tk-stamp { position: absolute; right: .45em; bottom: .3em; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 6.4em; height: 6.4em;
+  border: .2em solid var(--tk-red); border-radius: 50%; color: var(--tk-red); font-weight: 900; font-size: .6em; line-height: 1.12; transform: rotate(-12deg); opacity: .86;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='2' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.95'/%3E%3C/filter%3E%3Crect width='80' height='80' filter='url(%23m)'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='2' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.95'/%3E%3C/filter%3E%3Crect width='80' height='80' filter='url(%23m)'/%3E%3C/svg%3E"); }
+.tk-stamp b { width: 100%; margin-top: .1em; border-top: .12em solid var(--tk-red); border-bottom: .12em solid var(--tk-red); font-size: 1.85em; letter-spacing: .12em; line-height: 1.25; text-align: center; }
