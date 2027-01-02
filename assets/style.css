@@ -237,7 +237,10 @@ h1 { text-wrap: balance; word-break: auto-phrase; }
 .post-header { margin: 0 0 18px; padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
 .post-title { font-size: 1.55rem; font-weight: 800; margin: 0; }
 .archive h1 { font-size: 1.55rem; font-weight: 800; margin: 0 0 20px; }
-.archive h2 { margin-top: 28px; }
+/* 一覧の見出し。上の「区画の見出し」の規則(section > h2)より強くしないと、前の余白が 0 に戻る */
+.site-main .archive h2 { margin-top: 56px; }
+/* ページの題のすぐ下に来る見出しは、題との間を広げない */
+.site-main .archive h1 + h2, .site-main .archive h1 + section > h2 { margin-top: 28px; }
 .post-body h2 { margin-top: 56px; }
 .post-body h2:first-child { margin-top: 0; }
 .post-body h3 { font-size: 1.02rem; font-weight: 800; margin: 22px 0 6px; }
